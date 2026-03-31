@@ -1,0 +1,51 @@
+[
+  {
+    "Id": 1,
+    "ParticipantId": 7,
+    "EventId": 1,
+    "RegistrationDate": "2026-03-19T13:22:01.7257528Z",
+    "Status": 1
+  },
+  {
+    "Id": 2,
+    "ParticipantId": 6,
+    "EventId": 1,
+    "RegistrationDate": "2026-03-17T13:22:01.7259223Z",
+    "Status": 1
+  },
+  {
+    "Id": 3,
+    "ParticipantId": 8,
+    "EventId": 2,
+    "RegistrationDate": "2026-03-18T13:22:01.7259237Z",
+    "Status": 1
+  },
+  {
+    "Id": 4,
+    "ParticipantId": 8,
+    "EventId": 1,
+    "RegistrationDate": "2026-03-17T13:22:01.7259493Z",
+    "Status": 1
+  },
+  {
+    "Id": 5,
+    "ParticipantId": 4,
+    "EventId": 1,
+    "RegistrationDate": "2026-03-12T13:22:01.7259502Z",
+    "Status": 1
+  },
+  {
+    "Id": 6,
+    "ParticipantId": 1,
+    "EventId": 3,
+    "RegistrationDate": "2026-03-11T13:22:01.725951Z",
+    "Status": 1
+  },
+  {
+    "Id": 7,
+    "ParticipantId": 9,
+    "EventId": 2,
+    "RegistrationDate": "2026-03-21T13:22:01.7259515Z",
+    "Status": 1
+  }
+]

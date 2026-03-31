@@ -1,0 +1,122 @@
+[
+  {
+    "Id": 1,
+    "Title": "Palestra: Computa\u00E7\u00E3o Qu\u00E2ntica",
+    "Speaker": "Ana Maria",
+    "DateTime": "2026-04-01T22:22:01.7178236Z",
+    "Duration": "02:00:00",
+    "EventId": 1
+  },
+  {
+    "Id": 2,
+    "Title": "Mesa Redonda: Seguran\u00E7a",
+    "Speaker": "Jo\u00E3o Silva",
+    "DateTime": "2026-04-02T00:22:01.7179656Z",
+    "Duration": "01:00:00",
+    "EventId": 1
+  },
+  {
+    "Id": 3,
+    "Title": "Palestra: DevOps",
+    "Speaker": "Carlos Souza",
+    "DateTime": "2026-04-02T22:22:01.7179659Z",
+    "Duration": "01:30:00",
+    "EventId": 1
+  },
+  {
+    "Id": 4,
+    "Title": "Workshop: CAD",
+    "Speaker": "Mariana Rocha",
+    "DateTime": "2026-04-11T22:22:01.7179698Z",
+    "Duration": "03:00:00",
+    "EventId": 2
+  },
+  {
+    "Id": 5,
+    "Title": "Palestra: Materiais",
+    "Speaker": "Pedro Alves",
+    "DateTime": "2026-04-12T03:22:01.71797Z",
+    "Duration": "01:00:00",
+    "EventId": 2
+  },
+  {
+    "Id": 6,
+    "Title": "Oficina: Estruturas",
+    "Speaker": "Luciana Lima",
+    "DateTime": "2026-04-12T22:22:01.7179704Z",
+    "Duration": "02:00:00",
+    "EventId": 2
+  },
+  {
+    "Id": 7,
+    "Title": "Palestra: Redes Neurais",
+    "Speaker": "Ricardo Pereira",
+    "DateTime": "2026-04-21T22:22:01.7179706Z",
+    "Duration": "02:00:00",
+    "EventId": 3
+  },
+  {
+    "Id": 8,
+    "Title": "Hands-on: TensorFlow",
+    "Speaker": "Fernanda Castro",
+    "DateTime": "2026-04-22T00:22:01.7179707Z",
+    "Duration": "03:00:00",
+    "EventId": 3
+  },
+  {
+    "Id": 9,
+    "Title": "Keynote: \u00C9tica em IA",
+    "Speaker": "M\u00E1rio Gomes",
+    "DateTime": "2026-04-22T04:22:01.7179708Z",
+    "Duration": "01:00:00",
+    "EventId": 3
+  },
+  {
+    "Id": 10,
+    "Title": "Sess\u00E3o: Startups",
+    "Speaker": "Beatriz Dias",
+    "DateTime": "2026-04-02T03:22:01.7179711Z",
+    "Duration": "01:00:00",
+    "EventId": 1
+  },
+  {
+    "Id": 11,
+    "Title": "Painel: Educa\u00E7\u00E3o",
+    "Speaker": "Henrique Nunes",
+    "DateTime": "2026-04-12T05:22:01.7179713Z",
+    "Duration": "01:00:00",
+    "EventId": 2
+  },
+  {
+    "Id": 12,
+    "Title": "Mesa: Pesquisa",
+    "Speaker": "Paula Teixeira",
+    "DateTime": "2026-04-03T03:22:01.7179714Z",
+    "Duration": "01:00:00",
+    "EventId": 1
+  },
+  {
+    "Id": 13,
+    "Title": "Lab: Rob\u00F3tica",
+    "Speaker": "Diego Martins",
+    "DateTime": "2026-04-13T03:22:01.7179731Z",
+    "Duration": "02:00:00",
+    "EventId": 2
+  },
+  {
+    "Id": 14,
+    "Title": "Boas-vindas",
+    "Speaker": "Comit\u00EA",
+    "DateTime": "2026-04-01T21:22:01.7179732Z",
+    "Duration": "00:30:00",
+    "EventId": 1
+  },
+  {
+    "Id": 15,
+    "Title": "Encerramento",
+    "Speaker": "Comit\u00EA",
+    "DateTime": "2026-04-22T07:22:01.7179736Z",
+    "Duration": "00:30:00",
+    "EventId": 3
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "Id": 1,
+    "ParticipantId": 1,
+    "EventId": 1,
+    "WorkloadHours": 8,
+    "IssueDate": "2026-03-22T13:22:01.7261018Z"
+  },
+  {
+    "Id": 2,
+    "ParticipantId": 2,
+    "EventId": 2,
+    "WorkloadHours": 8,
+    "IssueDate": "2026-03-21T13:22:01.726131Z"
+  },
+  {
+    "Id": 3,
+    "ParticipantId": 3,
+    "EventId": 3,
+    "WorkloadHours": 8,
+    "IssueDate": "2026-03-20T13:22:01.7261312Z"
+  },
+  {
+    "Id": 4,
+    "ParticipantId": 4,
+    "EventId": 1,
+    "WorkloadHours": 8,
+    "IssueDate": "2026-03-19T13:22:01.7261313Z"
+  },
+  {
+    "Id": 5,
+    "ParticipantId": 5,
+    "EventId": 2,
+    "WorkloadHours": 8,
+    "IssueDate": "2026-03-18T13:22:01.7261314Z"
+  }
+]
